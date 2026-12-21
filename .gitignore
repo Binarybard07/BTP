@@ -23,6 +23,7 @@ Resources/
 nautilus_trader/
 RM_TM_TF_Combo/
 OpenAlgo/
+Presentation & Reports/
 log/
 logs/
 *.env
