@@ -12,6 +12,7 @@ wheels/
 *.csv
 /data
 *.html
+*.xlsx
 *.pdf
 *.txt
 *.pkl
